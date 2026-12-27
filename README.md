@@ -98,7 +98,7 @@ This dataset is licensed under the [Creative Commons Attribution 4.0 Internation
 
 ## How to cite
 
-Zimmer, L., Gordon-Hecker, T., Choshen-Hillel, S., Gileles-Hillel, A., & Perry, A. ([YEAR]). *Data for: Motivation to empathize is not modulated by chronotype and time-of-day alignment* [Data set]. Zenodo. [TO ADD: Zenodo DOI]
+Zimmer, L., Gordon-Hecker, T., Choshen-Hillel, S., Gileles-Hillel, A., & Perry, A. (Manuscript in preparation). *Data for: Motivation to empathize is not modulated by chronotype and time-of-day alignment* (Version 1.0.0) [Data set]. Zenodo. [The DOI is shown on the Zenodo record for this dataset.]
 
 ## Funding
 
