@@ -94,7 +94,7 @@ Written responses are verbatim and have not been corrected for spelling.
 - The photographs used as stimuli are not included.
 
 ## License
-
+This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the data, provided you give appropriate credit by citing the dataset as shown below.
 
 ## How to cite
 
