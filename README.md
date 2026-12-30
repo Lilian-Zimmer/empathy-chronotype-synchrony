@@ -4,7 +4,7 @@ De-identified data from two online studies testing whether people are more willi
 
 **Authors:** Lilian Zimmer, Tom Gordon-Hecker, Shoham Choshen-Hillel, Alex Gileles-Hillel, Anat Perry
 **Contact:** Lilian Zimmer, Lilifbu@gmail.com
-**Dataset DOI:** [TO ADD: Zenodo DOI]
+**Dataset DOI:** see the Zenodo record for this dataset
 **Article:** Manuscript in preparation. 
 
 ## Files
@@ -31,7 +31,7 @@ Participants were UK residents recruited through Prolific. Chronotype was assess
 
 Ethics approval was given by the Ethics Committee of the Faculty of Social Sciences, The Hebrew University of Jerusalem.
 
-**Study 1 drop-outs.** To reproduce the main Study 1 analyses, keep only participants who have both a `session` 1 row and a `session` 2 row. Participants who completed session 1 only have no values for `gender`, `age` or `ETP_1` to `ETP_4`, because these were collected at the end of session 2.
+**Study 1 drop-outs.** To reproduce the main Study 1 analyses, keep only participants who have both a `session` 1 row and a `session` 2 row. Participants who completed session 1 only have no values for `gender`, `age` or `ETP_1` to `ETP_4`, because these were collected only in session 2.
 
 ## Variables in both files
 
@@ -49,7 +49,7 @@ Ethics approval was given by the Ethics Committee of the Faculty of Social Scien
 | `gender` | 1 = man, 2 = woman, 3 = other (3 occurs in Study 2 only) |
 | `age` | Age in years |
 | `Response Status` | Survey completion status (`Completed` in all rows) |
-| `Timestamp (mm/dd/yyyy)` | Date and time recorded by the survey platform, month first. Some entries include seconds, and others do not. 
+| `Timestamp (mm/dd/yyyy)` | Date and time recorded by the survey platform, month first (UK time, start of the session). Some entries include seconds, and others do not. |
 | `Time Taken to Complete (Seconds)` | Time taken to complete the survey |
 | `Block Order` | Order in which survey blocks were shown, separated by vertical bars. Available for 98 participants in Study 2. |
 
@@ -62,7 +62,7 @@ Written responses are verbatim and have not been corrected for spelling.
 | `session` | 1 = first experimental session, 2 = second |
 | `version` | First letter: `A` = morning session first, `B` = evening session first. Second letter: stimulus set used in session 1 (`X` or `Y`). |
 | `stimuli_set` | Stimulus set in this session: `X` = `q1` to `q20`, `Y` = `q21` to `q40`. Columns for the other set are empty. |
-| `ETP_1` to `ETP_4` | Empathy Time Preference items: 1 = 08:00-10:00, 2 = 11:00-13:00, 3 = 15:00-17:00, 4 = 19:00-21:00, 5 = 22:00-00:00. The scale score is the mean of the four items. One participant has no answer to `ETP_3`. [TO ADD: wording of each item] |
+| `ETP_1` to `ETP_4` | Empathy Time Preference items: 1 = 08:00-10:00, 2 = 11:00-13:00, 3 = 15:00-17:00, 4 = 19:00-21:00, 5 = 22:00-00:00. The scale score is the mean of the four items. One participant has no answer to `ETP_3`.
 | `sleep_Len` | Self-reported sleep duration the previous night (hh:mm:ss) |
 | `sleep_Sat` | Satisfaction with the previous night's sleep, 1 = very unsatisfied to 5 = very satisfied. One value is missing. |
 | `msf_sc` | Chronotype estimate from the µMCTQ: sleep-corrected midpoint of sleep on free days, as clock time (hh:mm:ss) |
@@ -92,13 +92,15 @@ Written responses are verbatim and have not been corrected for spelling.
 
 - Prolific IDs were replaced with study codes. Free-text comments about the study were removed to protect participants' privacy.
 - The photographs used as stimuli are not included.
+- Two sleep durations in Study 1, session 2 are implausible and are left as recorded: `S1_253` (00:00:00) and `S1_291` (22:00:00).
+- Version 1.1.0: corrected IRI scores for the 98 Owls tested in the evening. All other values are unchanged.
 
 ## License
 This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the data, provided you give appropriate credit by citing the dataset as shown below.
 
 ## How to cite
 
-Zimmer, L., Gordon-Hecker, T., Choshen-Hillel, S., Gileles-Hillel, A., & Perry, A. (Manuscript in preparation). *Data for: Motivation to empathize is not modulated by chronotype and time-of-day alignment* (Version 1.0.0) [Data set]. Zenodo. [The DOI is shown on the Zenodo record for this dataset.]
+Zimmer, L., Gordon-Hecker, T., Choshen-Hillel, S., Gileles-Hillel, A., & Perry, A. (2026). *Data for: Motivation to empathize is not modulated by chronotype and time-of-day alignment* (Version 1.1.0) [Data set]. Zenodo. The DOI is shown on the Zenodo record for this dataset
 
 ## Funding
 
